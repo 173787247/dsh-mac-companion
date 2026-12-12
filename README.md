@@ -1,5 +1,7 @@
 # dsh-mac-companion
 
+> **DSH 0.3.0-rc.1：** 已适配 DeepSeek Harness `0.3.0-rc.1`（`engines.dsh: ^0.3.0-rc.1`）。
+
 > Optional companion to [dsh-wsl-kit](https://github.com/173787247/dsh-wsl-kit). Not in `install.sh`.
 
 dsh（多半在 WSL）通过 HTTP 调用 **Mac 上的 Companion**，接入通知、Shortcuts、剪贴板。协议见 [`docs/PROTOCOL.md`](./docs/PROTOCOL.md)。
@@ -11,8 +13,8 @@ dsh（多半在 WSL）通过 HTTP 调用 **Mac 上的 Companion**，接入通知
 | 字段 | 值 |
 |------|----|
 | **插件** | `dsh-mac-companion` **0.1.1** |
-| **最低 dsh** | ≥ **0.1.2** |
-| **最新验证** | 以 [dsh-wsl-kit 兼容性](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) 为准（当前 **`0.2.3-alpha.4`**） |
+| **最低 dsh** | ≥ **0.3.0-rc.1** |
+| **最新验证** | 以 [dsh-wsl-kit 兼容性](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) 为准（当前 **`0.3.0-rc.1`**） |
 | **套件档位** | 可选（远程桥接） |
 
 ## 工具
